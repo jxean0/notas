@@ -1,0 +1,81 @@
+body {
+    font-family: Arial;
+    background-color: rgb(255, 255, 255);
+    margin: 20px;
+}
+
+#contenedor {
+    width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    text-align: center;
+}
+
+#formulario {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#inputTitulo {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+#inputContenido {
+    width: 95%;
+    padding: 10px;
+    height: 80px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+#btnAgregar {
+    width: 100%;
+    padding: 12px;
+    background-color: #4169e1;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btnAgregar:hover {
+    background-color: #1e4fd6;
+}
+
+.nota {
+    background-color: #dcdcdc;
+    padding: 15px;
+    margin-bottom: 15px;
+    width: 30%;
+    float: left;
+    margin-right: 15px;
+}
+
+.destacada {
+    background-color: yellow;
+}
+
+.nota h3 {
+    margin-top: 0;
+}
+
+.botones {
+    text-align: right;
+    margin-top: 10px;
+}
+
+.botones button {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
